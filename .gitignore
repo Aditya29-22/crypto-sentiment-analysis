@@ -1,0 +1,34 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Large data files (download from links in README)
+historical_trader_data.csv
+fear_greed_index.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp/helper scripts
+fix_encoding.py
+check_nb.py
+download_data.py
+create_notebook.py
+run_analysis.py
+analysis.py
+analysis.ipynb
+
+# Old plots directory
+plots/
